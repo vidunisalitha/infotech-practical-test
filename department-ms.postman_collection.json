@@ -1,0 +1,169 @@
+{
+	"info": {
+		"_postman_id": "d382bbce-0572-4ceb-b185-bdc29a513721",
+		"name": "department-ms",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45496513"
+	},
+	"item": [
+		{
+			"name": "all dep",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8082/doc-app/doctors",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8082",
+					"path": [
+						"doc-app",
+						"doctors"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "dep by id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8082/dep-app/departments/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8082",
+					"path": [
+						"dep-app",
+						"departments",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "create dep",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Jim Sticks\",\r\n    \"age\": \"39\",\r\n    \"address\": \"Colombo\",\r\n    \"nic\": \"6727448562v\",\r\n    \"tele\": \"0717106414\",\r\n    \"email\": \"jsticks@gmail.com\",\r\n    \"password\": \"pass123\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8083/pat-app/patients",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"pat-app",
+						"patients"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update pat",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": 2,\r\n    \"name\": \"Penny tool\",\r\n    \"age\": \"40\",\r\n    \"address\": \"Colombo\",\r\n    \"nic\": \"6727448562v\",\r\n    \"tele\": \"0717106414\",\r\n    \"email\": \"ptool@gmail.com\",\r\n    \"password\": \"pass123\",\r\n    \"img\": \"http://localhost:8083/pat-app/pat-imgs/default.jpg\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8083/pat-app/patients",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"pat-app",
+						"patients"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete pat",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8082/doc-app/doctors/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8082",
+					"path": [
+						"doc-app",
+						"doctors",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"jdoe@gmail.com\",\r\n    \"password\": \"pass123\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8083/pat-app/patients/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8083",
+					"path": [
+						"pat-app",
+						"patients",
+						"login"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

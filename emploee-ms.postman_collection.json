@@ -1,0 +1,199 @@
+{
+	"info": {
+		"_postman_id": "643b6efa-f9a9-4096-9251-f3586c3cf5b2",
+		"name": "emploee-ms",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45496513"
+	},
+	"item": [
+		{
+			"name": "all emps",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8082/doc-app/doctors",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8082",
+					"path": [
+						"doc-app",
+						"doctors"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "emp by id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8082/doc-app/doctors/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8082",
+					"path": [
+						"doc-app",
+						"doctors",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "create an emp",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Daya Hemachandra\",\r\n    \"age\": \"39\",\r\n    \"address\": \"Colombo\",\r\n    \"nic\": \"6727448562v\",\r\n    \"tele\": \"0717106414\",\r\n    \"email\": \"dhemachandra@gmail.com\",\r\n    \"password\": \"pass123\",\r\n    \"speciality\": \"Ophthalmology\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8082/doc-app/doctors",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8082",
+					"path": [
+						"doc-app",
+						"doctors"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update emp",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"Gregory Ginsberg\",\r\n    \"age\": \"60\",\r\n    \"address\": \"Kaduwela\",\r\n    \"nic\": \"200234900515\",\r\n    \"tele\": \"0787674548\",\r\n    \"email\": \"vnisalitha@gmail.com\",\r\n    \"password\": \"pass123\",\r\n    \"speciality\": \"Cardiology\",\r\n    \"role\": \"admin\",\r\n    \"availability\": true,\r\n    \"img\": null\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8082/doc-app/doctors",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8082",
+					"path": [
+						"doc-app",
+						"doctors"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete a emp",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8082/doc-app/doctors/11",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8082",
+					"path": [
+						"doc-app",
+						"doctors",
+						"11"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"gginsberg@gmail.com\",\r\n    \"password\": \"pass123\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8082/doc-app/doctors/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8082",
+					"path": [
+						"doc-app",
+						"doctors",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "checkpassword",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": 1,\r\n    \"password\": \"pass123\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8082/doc-app/doctors/checkpassword",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8082",
+					"path": [
+						"doc-app",
+						"doctors",
+						"checkpassword"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
